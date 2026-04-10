@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.egg-info/
+.eggs/
+templates.json
+main_old.py
+.pytest_cache/
