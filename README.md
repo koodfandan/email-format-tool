@@ -10,15 +10,11 @@
 - **快捷操作**：Ctrl+Enter 转换、Ctrl+Shift+C 复制、剪贴板粘贴
 - **现代 UI**：基于 customtkinter 的圆角暗色主题界面
 
-## 截图
-
-![界面预览](docs/screenshot.png)
-
 ## 使用方法
 
 ### 直接运行 exe（推荐）
 
-从 [Releases](../../releases) 下载 `邮箱格式转换工具.exe`，双击运行。无需安装 Python。
+从 [Releases](https://github.com/koodfandan/email-format-tool/releases) 下载 `EmailFormatTool.exe`，双击运行。无需安装 Python。
 
 ### 从源码运行
 
